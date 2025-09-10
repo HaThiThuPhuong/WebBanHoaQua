@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/Bai1.css">
+    <title>Xem Thông Tin Sách</title>
+    <script>
+        window.onload = function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const tenSach = urlParams.get('tenSach');
+            const soLuong = urlParams.get('soLuong');
+            const giaBan = urlParams.get('giaBan');
+
+            if (tenSach && soLuong && giaBan) {
+                document.getElementById('bookInfo').innerHTML = `
+                    <h2>Thông Tin Sách</h2>
+                    <p><strong>Tên Sách:</strong> ${tenSach}</p>
+                    <p><strong>Số Lượng:</strong> ${soLuong}</p>
+                    <p><strong>Giá Bán:</strong> ${giaBan} VND</p>
+                `;
+            } else {
+                document.getElementById('bookInfo').innerHTML = `
+                    <h2>Không có thông tin sách nào để hiển thị.</h2>
+                `;
+            }
+        };
+    </script>
+</head>
+<body>
+    <header class="menu">
+        <nav>
+            <ul>
+                <li><a href="Bai1.html">Trang Chủ</a></li>
+                <li><a href="gioi-thieu.html">Giới Thiệu</a></li>
+                <li><a href="xem.html">Xem</a></li>
+                <li><a href="nhap.html">Nhập</a></li>
+                <li><a href="./formLogin.html">Đăng Nhập</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="body-content" id="bookInfo"></div>
+
+    <footer class="footer">
+        <p>Địa chỉ: Số 123, Đường ABC, Thành phố XYZ</p>
+        <p>Email: info@example.com</p>
+        <p>Điện thoại: 0123 456 789</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/Bai1.css">
+    <title>Kiểm Tra Quyền</title>
+</head>
+<body>
+    <header class="menu">
+        <nav>
+            <ul>
+                <li><a href="./Bai1.html">Trang Chủ</a></li>
+                <li><a href="./gioi-thieu.html">Giới Thiệu</a></li>
+                <li><a href="./xem.html">Xem</a></li>
+                <li><a href="./nhap.html">Nhập</a></li>
+                <li><a href="./formLogin.html">Đăng Nhập</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="body-content">
+        <h2>Kiểm Tra Quyền Truy Cập</h2>
+        <p>
+            <script>
+                // Lấy email từ URL
+                const urlParams = new URLSearchParams(window.location.search);
+                const email = urlParams.get('email');
+
+                // Danh sách email và quyền truy cập
+                const adminEmail = "admin@gmail.com";
+                const userEmail = "user@gmail.com";
+
+                if (email === adminEmail) {
+                    // Chuyển hướng đến trang nhập sách nếu là admin
+                    window.location.href = "input_book.html";
+                } else {
+                    // Thông báo và quay về trang chủ nếu không phải admin
+                    document.write("<p>Bạn không có quyền truy cập vào trang này.</p>");
+                    document.write("<p><a href='Bai1.html'>Quay lại Trang Chủ</a></p>");
+                }
+            </script>
+        </p>
+    </div>
+
+    <footer class="footer">
+        <p>Địa chỉ: Số 123, Đường ABC, Thành phố XYZ</p>
+        <p>Email: info@example.com</p>
+        <p>Điện thoại: 0123 456 789</p>
+    </footer>
+</body>
+</html>

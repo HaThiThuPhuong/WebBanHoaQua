@@ -1,0 +1,95 @@
+/* Cấu hình chung cho body */
+body {
+    font-family: Arial, sans-serif; 
+    margin: 0; /* Loại bỏ khoảng cách mặc định xung quanh body */
+    padding: 0; /* Loại bỏ khoảng cách bên trong body */
+    line-height: 1.6; /* Thiết lập chiều cao dòng */
+}
+
+/* Cấu hình cho phần header với lớp banner */
+header.banner {
+    display: flex; /* Sử dụng Flexbox để sắp xếp các phần tử con theo hàng */
+    align-items: center; /* Căn giữa các phần tử con theo chiều dọc */
+    background-color: #f0f0f0; /* Màu nền cho banner */
+    padding: 20px; /* Khoảng cách xung quanh nội dung trong header */
+}
+
+/* Cấu hình cho hình ảnh trong banner */
+.banner-image img {
+    max-width: 50%; /* Hình ảnh chiếm tối đa 50% chiều rộng của phần tử cha */
+    height: auto; /* Chiều cao tự động điều chỉnh theo tỷ lệ của hình ảnh */
+}
+
+/* Cấu hình cho văn bản trong banner */
+.banner-text {
+    padding-left: 20px; /* Khoảng cách bên trái cho văn bản */
+}
+
+/* Cấu hình cho menu */
+.menu {
+    background-color: #333; /* Màu nền cho menu */
+}
+
+/* Cấu hình cho danh sách menu */
+.menu ul {
+    list-style-type: none; /* Loại bỏ gạch đầu dòng trong danh sách */
+    padding: 0; /* Loại bỏ padding mặc định của danh sách */
+    margin: 0; /* Loại bỏ margin mặc định của danh sách */
+    display: flex; /* Sử dụng Flexbox để sắp xếp các mục theo hàng */
+    justify-content: center; /* Căn giữa các mục trong menu */
+}
+
+/* Cấu hình cho các mục trong menu */
+.menu ul li {
+    margin: 0 15px; /* Khoảng cách giữa các mục trong menu */
+}
+
+/* Cấu hình cho liên kết trong menu */
+.menu a {
+    color: white; /* Màu chữ cho liên kết */
+    text-decoration: none; /* Loại bỏ gạch chân mặc định của liên kết */
+    padding: 10px; /* Thêm khoảng cách xung quanh liên kết */
+    display: block; /* Chuyển liên kết thành phần khối để chiều rộng bao trọn khoảng cách padding */
+}
+
+/* Hiệu ứng hover cho menu */
+.menu a:hover {
+    background-color: #575757; /* Màu nền thay đổi khi di chuột qua liên kết */
+}
+
+/* Cấu hình cho nội dung chính */
+.body-content {
+    padding: 20px; /* Khoảng cách xung quanh nội dung chính */
+}
+
+/* Cấu hình cho bảng */
+table {
+    width: 100%; /* Đặt chiều rộng của bảng là 100% chiều rộng của phần tử cha */
+    border-collapse: collapse; /* Gộp các đường viền của bảng để tạo ra một đường viền duy nhất */
+}
+
+/* Cấu hình cho ô bảng */
+th, td {
+    border: 1px solid #ddd; /* Đường viền cho các ô bảng */
+    padding: 8px; /* Khoảng cách trong mỗi ô bảng */
+    text-align: left; /* Căn trái nội dung trong các ô bảng */
+}
+
+/* Cấu hình cho footer */
+.footer {
+    background-color: #333; /* Màu nền cho footer */
+    color: white; /* Màu chữ cho footer */
+    text-align: center; /* Căn giữa nội dung trong footer */
+    padding: 10px; /* Khoảng cách xung quanh nội dung footer */
+}
+
+/* Responsive Design cho thiết bị nhỏ */
+@media (max-width: 768px) {
+    header.banner {
+        flex-direction: column; /* Đổi hướng sắp xếp thành cột cho thiết bị nhỏ */
+        text-align: center; /* Căn giữa văn bản trong banner */
+    }
+    .banner-image img {
+        max-width: 100%; /* Hình ảnh chiếm toàn bộ chiều rộng trong thiết bị nhỏ */
+    }
+}

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xử Lý Đăng Nhập</title>
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const email = urlParams.get('email');
+
+        if (email === 'admin@gmail.com') {
+            window.location.href = 'admin-dashboard.html'; // Chuyển đến trang admin
+        } else if (email === 'user@gmail.com') {
+            window.location.href = 'user-dashboard.html'; // Chuyển đến trang user
+        } else {
+            window.location.href = 'visitor-dashboard.html'; // Chuyển đến trang visitor
+        }
+    </script>
+</head>
+<body>
+    <h2>Đang xử lý...</h2>
+</body>
+</html>
